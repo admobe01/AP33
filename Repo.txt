@@ -1,0 +1,17 @@
+1.
+
+$ grep -A 14 -B 10 "EDIFICIO A" consumos.txt > ./resultado/resultado.txt
+
+2.
+
+$ grep -A 9 -B 2 "EDIFICIO A" ../consumos.txt | grep -v "\*" > a.txt
+
+$ grep -A 9 -B 2 "EDIFICIO D" ../consumos.txt | grep -v "\*" > b.txt
+
+3.
+
+$ grep "L" | grep "M" ../consumos.txt >> resultado2.txt
+$ grep "sem1" -A 5  ../totales.txt >> resultado2.txt
+
+4.
+
